@@ -5,10 +5,10 @@
 # ✦ Gabrielly ✦
 
 ```txt
-sleepy cat ⋆｡𖦹°‧
+i love my cat
 ```
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&color=9D7BFF&center=true&vCenter=true&width=500&lines=Front-end+Developer;Tech+Student;Anime+Lover;Welcome+to+my+profile..." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=4000&color=A78BFA&center=true&vCenter=true&width=900&lines=Olá!+Eu+sou+Gabrielly+Galvão;Aluna+do+IF+Baiano;Cursando+Técnico+em+Informática;Seja+bem-vindo+ao+meu+perfil..." />
 
 </div>
 
@@ -18,10 +18,9 @@ sleepy cat ⋆｡𖦹°‧
 
 ## ✦ About Me ✦
 
-🌌 Técnica em Informática  
-💜 Amo estética dark/blue  
-🎧 Música + programação  
-✨ Aprendendo JavaScript e C#
+ Técnica em Informática   
+ Música + programação  
+ Aprendendo JavaScript e C#
 
 </div>
 
@@ -43,7 +42,7 @@ sleepy cat ⋆｡𖦹°‧
 
 ## ✦ Technologies ✦
 
-<img src="https://skillicons.dev/icons?i=html,css,js,cs,python,vscode,git" />
+<img src="https://skillicons.dev/icons?i=html,css,js,vscode" />
 
 </div>
 
@@ -51,14 +50,10 @@ sleepy cat ⋆｡𖦹°‧
 
 <div align="center">
 
-## ✦ Connect ✦
+## ✦ Social network ✦
 
-<a href="https://instagram.com/SEUUSER">
+<a href="https://instagram.com/gabrielly.galvaoo">
 <img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-
-<a href="https://discord.com">
-<img src="https://img.shields.io/badge/Discord-111827?style=for-the-badge&logo=discord&logoColor=white">
 </a>
 
 </div>
